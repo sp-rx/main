@@ -375,11 +375,34 @@ function toggleSelector() {
       <span class="card-arrow">↗</span>
     </a>
 
-    <a class="card" href="https://sp-rx.github.io/super_rx_2/" target="_blank">
+   <a id="super_rx_2" class="card" href="https://sp-rx.github.io/super_rx_2/" target="_blank" style="display:none">
       <div class="card-img-wrap"><img src="https://sp-rx.github.io/main/main/4.jpg" alt="SP-RX Eye Exam"></div>
       <span class="card-label">SP-RX Eye Exam</span>
       <span class="card-arrow">↗</span>
     </a>
+
+   <a id="RX_calculator" class="card" href="https://sp-rx.github.io/RX_calculator/" target="_blank">
+      <div class="card-img-wrap"><img src="https://sp-rx.github.io/main/main/4.jpg" alt="RX Calculator"></div>
+      <span class="card-label">RX Calculator</span>
+      <span class="card-arrow">↗</span>
+    </a>
+
+
+   <script>
+function toggleSelector() {
+  const s10 = document.getElementById("super_rx_2");
+  const s20 = document.getElementById("RX_calculator");
+
+  if (s10.style.display === "none") {
+    s10.style.display = "";
+    s20.style.display = "none";
+  } else {
+    s10.style.display = "none";
+    s20.style.display = "";
+  }
+}
+</script>
+   
     <a class="card" href="https://sp-rx.github.io/rodenstock/" target="_blank">
       <div class="card-img-wrap"><img src="https://sp-rx.github.io/main/main/rodenstock.png" alt="Rodenstock"></div>
       <span class="card-label">Rodenstock</span>
